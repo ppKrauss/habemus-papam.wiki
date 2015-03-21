@@ -1,11 +1,14 @@
 This project presents a popular _template_ that can be used for illustrate, for test, or for [benchmark](https://en.wikipedia.org/wiki/Benchmark_(computing)), by any [algorithm](https://en.wikipedia.org/wiki/Algorithm) promoted as being a "[template processor](https://en.wikipedia.org/wiki/Template_processor)".
 
 _Habemus Papam_ is supplied in 3 forms, described below:
-  1. [Simplified version](#Simplified): in [modern latin](https://en.wikipedia.org/wiki/Contemporary_Latin) without [declensions](https://en.wikipedia.org/wiki/Declension) and Simple English.
+  1. [Simplified version](#simplified): in [modern latin](https://en.wikipedia.org/wiki/Contemporary_Latin) without [declensions](https://en.wikipedia.org/wiki/Declension) and Simple English.
   2. [Official](#Official Template): in latin and with some language complications.
-  3. [Multilingual](#Multilingual Template): in other languages, translations from latin for broadcasting, registered as written record at news media.
+  3. [Multilingual](#multilingual-template): in other languages, translations from latin for broadcasting, registered as written record at news media.
 
 test: [Official Template] or [[Official Template]] or [#Official Template] or [[#Official Template]] 
+
+test: [Official Template|Official Template] or [[Official Template|Official Template]] or [#Official Template|Official Template] or [[#Official Template|Official Template]] 
+
 
 ## Rationale ##
 
