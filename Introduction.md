@@ -1,8 +1,9 @@
-This project presents a popular _template_ that can be used for illustrate, for test, or for benchmark, by any algorithm promoted as being a "template processor".
+This project presents a popular _template_ that can be used for illustrate, for test, or for [benchmark](https://en.wikipedia.org/wiki/Benchmark_(computing)), by any [algorithm](https://en.wikipedia.org/wiki/Algorithm) promoted as being a "[template processor](https://en.wikipedia.org/wiki/Template_processor)".
 
-_Habemus Papam_ is supplied in two forms, described below:
-  * [Official](#Official_Template.md): in latin.
-  * [Multilingual](#Multilingual_Template.md): in other languages, translations from latin for broadcasting, registered as written record at news media.
+_Habemus Papam_ is supplied in 3 forms, described below:
+  1. [Simplified version](#Simplified): in [modern latin](https://en.wikipedia.org/wiki/Contemporary_Latin) without [declensions](https://en.wikipedia.org/wiki/Declension) and Simple English.
+  2. [Official](#Official_Template.md): in latin and with some language complications.
+  3. [Multilingual](#Multilingual_Template.md): in other languages, translations from latin for broadcasting, registered as written record at news media.
 
 ## Rationale ##
 
@@ -24,7 +25,7 @@ Adopting here the [smallest-template-system](https://code.google.com/p/smallest-
 Please send an e-mail or add a comment at the Wiki pages, for any correction, suggestion or add material.
 
 # Official Template #
-Latin is the language of the "Ancient Catholic Church", and the official announcement is only in latin.  The protocol includes an entire context:
+[Latin](https://en.wikipedia.org/wiki/Latin) is the language of the "Ancient Catholic Church", and the official announcement is only in latin.  The protocol includes an entire context:
 
 <blockquote>
 Before the first appearance of the papa at the balcony of Saint Peter's Basilica  a Cardinal Protodeacons give the traditional <i>Habemus Papam</i> announcement in Latin.<br>
@@ -62,6 +63,8 @@ qui sibi nomen imposuit {$PapalName}.
 ```
 
 This is template use _direct_ expansion, so is the simplest and more usual for template systems.
+
+... see also [Simple English](https://simple.wikipedia.org/wiki/Basic_English) version ...
 
 # Multilingual Template #
 
