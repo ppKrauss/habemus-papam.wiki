@@ -1,5 +1,3 @@
-# Introduction #
-
 This project presents a popular _template_ that can be used for illustrate, for test, or for benchmark, by any algorithm promoted as being a "template processor".
 
 _Habemus Papam_ is supplied in two forms, described below:
