@@ -1,14 +1,9 @@
 This project presents a popular _template_ that can be used for illustrate, for test, or for [benchmark](https://en.wikipedia.org/wiki/Benchmark_(computing)), by any [algorithm](https://en.wikipedia.org/wiki/Algorithm) promoted as being a "[template processor](https://en.wikipedia.org/wiki/Template_processor)".
 
 _Habemus Papam_ is supplied in 3 forms, described below:
-  1. [Simplified version](#simplified): in [modern latin](https://en.wikipedia.org/wiki/Contemporary_Latin) without [declensions](https://en.wikipedia.org/wiki/Declension) and Simple English.
-  2. [Official](#Official Template): in latin and with some language complications.
+  1. [Simplified version](#simplified-version): in Simple English, from the  modern Latin without declensions.
+  2. [Official](#official-template): in Latin with declensions.
   3. [Multilingual](#multilingual-template): in other languages, translations from latin for broadcasting, registered as written record at news media.
-
-test: [Official Template] or [[Official Template]] or [#Official Template] or [[#Official Template]] 
-
-test: [Official Template|Official Template] or [[Official Template|Official Template]] or [#Official Template|Official Template] or [[#Official Template|Official Template]] 
-
 
 ## Rationale ##
 
@@ -18,7 +13,7 @@ to check if a system promoted as being "template system", is in fact it.
 
 The "[Habemus Papam](http://en.wikipedia.org/wiki/Habemus_Papam)" announcement rules is, probably, the oldest (1605)
 well-knowed and well-documented  formally expressed template.
-It is also very popular -- with revivival moments in the news media, [like 2013-03-13](http://stats.grok.se/en/201303/Habemus_Papam) --, and perhaps, also  the "simplest real case" of template use (more than 400 yers of use!).
+It is also very popular &ndash; with revivival moments in the news media, [like 2013-03-13](http://stats.grok.se/en/201303/Habemus_Papam) --, and perhaps, also  the "simplest real case" of template use (more than 400 yers of use!).
 
 ## Conventions ##
 Adopting here the [smallest-template-system](https://code.google.com/p/smallest-template-system/wiki/TemplateSyntax) _template syntax_, with default `{$argument_name}` placeholders.
@@ -57,6 +52,8 @@ modify the template to a simplified version (see below).
 
 ## Simplified version ##
 
+In [modern latin](https://en.wikipedia.org/wiki/Contemporary_Latin) without [declensions](https://en.wikipedia.org/wiki/Declension),
+
 ```xml
 Annuntio vobis gaudium magnum;
 Habemus Papam:
@@ -69,7 +66,17 @@ qui sibi nomen imposuit {$PapalName}.
 
 This is template use _direct_ expansion, so is the simplest and more usual for template systems.
 
-... see also [Simple English](https://simple.wikipedia.org/wiki/Basic_English) version ...
+A [Simple English](https://simple.wikipedia.org/wiki/Basic_English) version:
+
+```xml
+ I announce to you a great joy:
+ We have a Pope!
+
+ The most eminent and most reverend Lord,
+ the Lord {$FirstName},
+ Cardinal of the Holy Roman Church {$LastName},
+ Who takes to himself the name of {$PapalName}.
+```
 
 # Multilingual Template #
 
