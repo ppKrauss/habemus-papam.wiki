@@ -2,8 +2,10 @@ This project presents a popular _template_ that can be used for illustrate, for 
 
 _Habemus Papam_ is supplied in 3 forms, described below:
   1. [Simplified version](#Simplified): in [modern latin](https://en.wikipedia.org/wiki/Contemporary_Latin) without [declensions](https://en.wikipedia.org/wiki/Declension) and Simple English.
-  2. [Official](#Official_Template.md): in latin and with some language complications.
-  3. [Multilingual](#Multilingual_Template.md): in other languages, translations from latin for broadcasting, registered as written record at news media.
+  2. [Official](#Official Template): in latin and with some language complications.
+  3. [Multilingual](#Multilingual Template): in other languages, translations from latin for broadcasting, registered as written record at news media.
+
+test: [Official Template] or [[Official Template]] or [#Official Template] or [[#Official Template]] 
 
 ## Rationale ##
 
