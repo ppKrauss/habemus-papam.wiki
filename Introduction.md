@@ -1,7 +1,7 @@
 This project presents a popular _template_ that can be used for illustrate, for test, or for [benchmark](https://en.wikipedia.org/wiki/Benchmark_(computing)), by any [algorithm](https://en.wikipedia.org/wiki/Algorithm) promoted as being a "[template processor](https://en.wikipedia.org/wiki/Template_processor)".
 
-_Habemus Papam_ is supplied in 3 forms, described below:
-  1. [Simplified version](#simplified-version): in Simple English, from the  modern Latin without declensions.
+_Habemus Papam_ is supplied in three forms, described below:
+  1. [Simplified](#simplified-template): in English (or Latin without declensions).
   2. [Official](#official-template): in Latin with declensions.
   3. [Multilingual](#multilingual-template): in other languages, translations from latin for broadcasting, registered as written record at news media.
 
@@ -11,12 +11,14 @@ _Habemus Papam_ is supplied in 3 forms, described below:
 so, it is important for didactic goals; and as a "minimal criteria",
 to check if a system promoted as being "template system", is in fact it.
 
-The "[Habemus Papam](http://en.wikipedia.org/wiki/Habemus_Papam)" announcement rules is, probably, the oldest (1605)
-well-knowed and well-documented  formally expressed template.
+The "[Habemus Papam](http://en.wikipedia.org/wiki/Habemus_Papam)" announcement rules is, probably, the oldest (circa 1534 or 1605) 
+well-knowed and well-documented  formally expressed *template*.
 It is also very popular &ndash; with revivival moments in the news media, [like 2013-03-13](http://stats.grok.se/en/201303/Habemus_Papam) --, and perhaps, also  the "simplest real case" of template use (more than 400 yers of use!).
 
 ## Conventions ##
 Adopting here the [smallest-template-system](https://code.google.com/p/smallest-template-system/wiki/TemplateSyntax) _template syntax_, with default `{$argument_name}` placeholders.
+
+The reference-model is the XSLT template.
 
 ## Implementations ##
 ... see downloads ... under construction ...
@@ -50,7 +52,7 @@ The _Habemus Papam_ announcement rules  require to transform _firstName_ into la
 If _template system_ have not this issue, we can delegate this transform rules to the input data supplier, and
 modify the template to a simplified version (see below).
 
-## Simplified version ##
+## Simplified template ##
 
 In [modern latin](https://en.wikipedia.org/wiki/Contemporary_Latin) without [declensions](https://en.wikipedia.org/wiki/Declension),
 
